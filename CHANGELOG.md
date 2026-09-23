@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.0.0 (2026-09-23)
+
+* docs: improve English README ([2f022d2](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/commit/2f022d2))
+* Clean up README by removing unnecessary sections ([856a2dd](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/commit/856a2dd))
+* Fix download button ([5ba5654](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/commit/5ba5654))
+* Initial commit — my own copy ([421cf75](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/commit/421cf75))
+
 ## 1.0.0 (2025-11-24)
 
 * About Page Done, created FadeUp Comp + min Fixes ([21211d1](https://github.com/andrew-berezovskyi/TheHotelKyivWeb/commit/21211d1))
