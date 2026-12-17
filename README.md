@@ -1,5 +1,7 @@
 # The Hotel Kyiv · Website and App Download
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 An Astro site for a hotel concept with a browser-based inquiry form and a downloadable Windows installer. The site presents the hotel and distributes the installer. Reservations and room inventory are outside its scope.
 
 [Live site](https://thekyivhotel-serm.onrender.com/) · [Releases](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/releases) · [License](LICENSE)
@@ -45,4 +47,8 @@ Astro exposes values prefixed with `PUBLIC_` to the browser. Use only browser-sa
 
 The [Hotel Kyiv MVC showcase](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Showcase) is a separate presentation demo implemented in ASP.NET Core.
 
-The site is adapted from [ChiragChrg's portfolio](https://github.com/ChiragChrg/portfolio). See [LICENSE](LICENSE) for the MIT terms and attribution.
+The site is adapted from [ChiragChrg's portfolio](https://github.com/ChiragChrg/portfolio).
+
+## License
+
+The existing [MIT License](LICENSE) records ChiragChrg’s copyright notice for the upstream template and applies to the MIT-licensed code. The Windows installer, PDFs, fonts, images, logos, and other third-party materials are governed by their own permissions. See [Third-party notices](THIRD_PARTY_NOTICES.md).
