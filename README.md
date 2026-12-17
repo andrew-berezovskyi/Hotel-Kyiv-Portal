@@ -4,7 +4,7 @@
 
 An Astro site for a hotel concept with a browser-based inquiry form and a downloadable Windows installer. The site presents the hotel and distributes the installer. Reservations and room inventory are outside its scope.
 
-[Live site](https://thekyivhotel-serm.onrender.com/) · [Releases](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/releases) · [License](LICENSE)
+[Live site](https://thekyivhotel-serm.onrender.com/) · [Releases](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Portal/releases) · [License](LICENSE)
 
 ## Features
 
@@ -14,14 +14,14 @@ An Astro site for a hotel concept with a browser-based inquiry form and a downlo
 
 ## Run locally
 
-Use Node.js 22, the version configured by the release workflow, and npm. From the repository root:
+Use Node.js 22, the version configured by the GitHub workflows, and npm. The install step below matches the existing Render build:
 
 ```sh
-npm ci
+npm install
 npm run dev
 ```
 
-Use the local URL printed by Astro. The dev script allows network access to the dev server via Astro's `--host` option. Run `npm run build` for Astro type checking and a static build, then `npm run preview` to inspect it.
+Use the local URL printed by Astro. The dev script allows network access to the dev server via Astro's `--host` option. Run `npm run build` for Astro type checking and a static build, then `npm run preview` to inspect it. Pull requests run the same static build in GitHub Actions without publishing a release.
 
 ### Configure inquiries
 
