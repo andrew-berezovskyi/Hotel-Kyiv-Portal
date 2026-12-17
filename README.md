@@ -1,34 +1,48 @@
-# The Hotel Kyiv — Website and Windows App Download
+# The Hotel Kyiv · Website and App Download
 
-An Astro hotel website with informational sections, an inquiry form, and a Windows installer download. The website is separate from the desktop hotel management application and does not provide its booking backend.
+An Astro site for a hotel concept with a browser-based inquiry form and a downloadable Windows installer. The site presents the hotel and distributes the installer. Reservations and room inventory are outside its scope.
 
-## Tech stack
+[Live site](https://thekyivhotel-serm.onrender.com/) · [Releases](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/releases) · [License](LICENSE)
 
-Astro 5, TypeScript, Tailwind CSS, Preact, GSAP, and EmailJS.
+## Features
+
+- Hotel, guest experience and app information with GSAP and Lenis animations.
+- A Preact inquiry form collects dates, guest count and a message, then sends them through EmailJS when configured.
+- A Windows installer button serves the file stored in [public/downloads](public/downloads/). The repository supplies a Windows executable. No macOS artifact is included.
 
 ## Run locally
 
-Install Node.js and npm, then run from the repository root:
+Use Node.js 22, the version configured by the release workflow, and npm. From the repository root:
 
-```bash
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-The terminal prints the local URL. Use `npm run build` to check and build the site, and `npm run preview` to inspect the build.
+Use the local URL printed by Astro. The dev script allows network access to the dev server via Astro's `--host` option. Run `npm run build` for Astro type checking and a static build, then `npm run preview` to inspect it.
 
-## Inquiry form and download
+### Configure inquiries
 
-The contact form uses EmailJS in the browser. Set `PUBLIC_EMAILJS_SERVICE_ID`, `PUBLIC_EMAILJS_TEMPLATE_ID`, and `PUBLIC_EMAILJS_PUBLIC_KEY` for your own EmailJS service in a local `.env` file or deployment environment. Messages cannot be sent without valid values.
+Set the following names in a local `.env` file or in the deployment environment. Use values from your own EmailJS account.
 
-The button in `src/components/AppDownload.astro` links to `/downloads/TheHotelKyivSetup.exe`. The installer is stored at `public/downloads/TheHotelKyivSetup.exe` and is copied into the static build. It targets Windows; installation on a particular machine is not verified here.
+| Variable | Purpose |
+| --- | --- |
+| `PUBLIC_EMAILJS_SERVICE_ID` | EmailJS service ID |
+| `PUBLIC_EMAILJS_TEMPLATE_ID` | EmailJS template ID, using `from_name`, `from_email` and `message` |
+| `PUBLIC_EMAILJS_PUBLIC_KEY` | Client-side EmailJS public key |
 
-## Project layout
+Astro exposes values prefixed with `PUBLIC_` to the browser. Use only browser-safe values here. Valid EmailJS configuration is required to send an inquiry.
 
-- `src/pages/` — pages.
-- `src/components/` — sections, Preact components, and the form.
-- `src/data/` — content for project cards.
-- `public/downloads/` — Windows installer.
-- `astro.config.mjs` — Astro configuration.
+## Project structure
 
-This site is adapted from [ChiragChrg's portfolio](https://github.com/ChiragChrg/portfolio); see [LICENSE](LICENSE) for license terms and attribution.
+- [src/pages](src/pages/) contains the landing page and project routes.
+- [src/components](src/components/) contains site sections, the app download button and the form.
+- [src/data](src/data/) contains content for the project cards.
+- [astro.config.mjs](astro.config.mjs) configures the Astro 5 site, Preact integration, Tailwind CSS 3 and asset compression. The source uses TypeScript.
+- [release.yml](.github/workflows/release.yml) runs Semantic Release on pushes to `main`. GitHub releases track the website package and are separate from the Windows installer served by the site.
+
+## Related project and credits
+
+The [Hotel Kyiv MVC showcase](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Showcase) is a separate presentation demo implemented in ASP.NET Core.
+
+The site is adapted from [ChiragChrg's portfolio](https://github.com/ChiragChrg/portfolio). See [LICENSE](LICENSE) for the MIT terms and attribution.
