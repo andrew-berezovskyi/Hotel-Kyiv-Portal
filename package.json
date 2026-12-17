@@ -2,11 +2,14 @@
   "name": "the-hotel-kyiv",
   "type": "module",
   "version": "1.0.0",
-  "homepage": "https://thehotelkyiv.com",
+  "homepage": "https://thekyivhotel-serm.onrender.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrew-berezovskyi/Hotel-Kyiv-Portal.git"
+  },
   "author": {
     "name": "The Hotel Kyiv",
-    "email": "hello@thehotelkyiv.com",
-    "url": "https://thehotelkyiv.com"
+    "url": "https://thekyivhotel-serm.onrender.com/"
   },
   "scripts": {
     "dev": "astro dev --host",

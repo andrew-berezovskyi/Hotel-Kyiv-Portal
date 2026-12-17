@@ -4,6 +4,8 @@ import { AstroFont } from "astro-font";
 import { join } from "node:path";
 import { Header, MobileHeader, Cursor } from "../components/UI";
 import { Footer } from "../components";
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
 ---
 
 <!doctype html>
@@ -34,13 +36,13 @@ import { Footer } from "../components";
 		<SEO
 			title="The Hotel Kyiv | Five-Star Luxury Above the Dnipro"
 			description="Discover luminous suites, Michelin-caliber dining, and holistic wellness rituals at The Hotel Kyiv, a five-star destination above the Dnipro."
-			canonical="https://thehotelkyiv.com/"
+			canonical={canonicalUrl}
 			openGraph={{
 				basic: {
 					title: "The Hotel Kyiv | Five-Star Luxury Above the Dnipro",
 					type: "website",
 					image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
-					url: "https://thehotelkyiv.com/",
+					url: canonicalUrl,
 				},
 			}}
 			twitter={{
@@ -69,7 +71,7 @@ import { Footer } from "../components";
 				meta: [
 					{
 						name: "twitter:url",
-						content: "https://thehotelkyiv.com/",
+						content: canonicalUrl,
 					},
 				],
 			}}
