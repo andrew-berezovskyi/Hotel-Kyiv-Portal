@@ -43,6 +43,6 @@ Astro exposes values prefixed with `PUBLIC_` to the browser. Use only browser-sa
 
 ## Related project and credits
 
-The [Hotel Kyiv MVC showcase](https://github.com/andrew-berezovskyi/the-kyiv-hotel-web) is a separate presentation demo implemented in ASP.NET Core.
+The [Hotel Kyiv MVC showcase](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Showcase) is a separate presentation demo implemented in ASP.NET Core.
 
 The site is adapted from [ChiragChrg's portfolio](https://github.com/ChiragChrg/portfolio). See [LICENSE](LICENSE) for the MIT terms and attribution.
