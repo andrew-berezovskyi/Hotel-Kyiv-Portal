@@ -2,6 +2,8 @@
 
 The [template repository](https://github.com/ChiragChrg/portfolio) is © 2025 ChiragChrg. Its MIT notice is preserved in [LICENSE](LICENSE).
 
+Copyright (c) 2025–2026 Andrew Berezovskyi for original adaptations to this website. The adaptations to the website code retain the MIT terms; the asset exclusions below still apply.
+
 | Component | Source and applicable terms |
 | --- | --- |
 | Poppins | [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/poppins/OFL.txt) |
