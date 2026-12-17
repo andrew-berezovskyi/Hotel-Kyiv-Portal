@@ -2,7 +2,7 @@
 
 An Astro site for a hotel concept with a browser-based inquiry form and a downloadable Windows installer. The site presents the hotel and distributes the installer. Reservations and room inventory are outside its scope.
 
-[Releases](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/releases) · [License](LICENSE)
+[Live site](https://thekyivhotel-serm.onrender.com/) · [Releases](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software/releases) · [License](LICENSE)
 
 ## Features
 
